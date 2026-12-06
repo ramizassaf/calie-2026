@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labs | CALIE 2026</title>
+<meta name="description" content="CALIE 2026: a 14-lab computer applications course for industrial engineering students, with datasets, test banks and worked solutions.">
+<link rel="stylesheet" href="../assets/calie.css">
+<style>
+.calie{max-width:1080px}
+.calie .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.calie a.card{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;background:#fff;transition:transform .08s,box-shadow .08s}
+.calie a.card:hover{transform:translateY(-2px);box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.calie a.card:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.calie .card .num{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--amber);font-weight:700}
+.calie .card b{font-size:16.5px;color:var(--green-dark);line-height:1.3}
+.calie .card .desc{font-size:14px;color:#3a4248}
+.calie .card .chips span{display:inline-block;font-size:11.5px;background:#eef2f0;color:var(--slate);border-radius:10px;padding:2px 8px;margin:0 4px 4px 0}
+.calie .card .foot{font-size:12.5px;color:var(--muted);border-top:1px solid var(--rule);padding-top:8px;margin-top:auto}
+.calie h3.part{margin:28px 0 4px;font-size:18px}.calie h3.part span{color:var(--amber);letter-spacing:1px;text-transform:uppercase;font-size:13px;margin-right:6px}
+.calie p.partlead{margin:0 0 12px;color:var(--muted)}
+.calie a.dataset{text-decoration:none}
+.calie .files td:last-child{white-space:nowrap}
+@media (max-width:600px){.calie .grid{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="site-head"><div class="site-wrap">
+<a class="site-brand" href="../index.html" aria-label="CALIE 2026 home"><span class="site-mark" aria-hidden="true">C</span><span class="site-name"><b>CALIE 2026</b><small>Computer Applications Lab for Industrial Engineers</small></span></a>
+<button class="site-toggle" type="button" aria-expanded="false" aria-controls="site-nav" onclick="var n=document.getElementById('site-nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
+<nav class="site-nav" id="site-nav" aria-label="Site"><a href="../labs/index.html" aria-current="page">Labs</a><a href="../test-banks/index.html">Test banks</a><a href="../solutions/index.html">Solutions</a><a href="../datasets/index.html">Datasets</a><a href="../downloads/index.html">Downloads</a><a href="../about/index.html">About</a></nav></div></header>
+<main class="calie site-main">
+<div class="hero"><div class="wk">14 labs</div><h1>The labs</h1>
+<p class="lead">Each lab has learning outcomes, a lesson with worked examples, downloadable data, and a practical assessment with a weighted rubric.</p></div>
+<div class="box tip"><span class="box-title">Extra resource</span><p><a href="../extras/Lab6_Extra_GoogleSheets.html">Google Sheets for visualisation</a> supports Lab 6: only the differences from Excel, with twelve questions on the Lab 6 data. Slides for Lab 4: <a href="../downloads/Notion_for_Industrial_Engineers.pptx" download>Notion for industrial engineers</a>.</p></div>
+<h3 class="part"><span>Part I</span> Professional and communication skills</h3><p class="partlead">Write a resume that gets read, present a technical result, and use generative AI with a verification habit.</p><div class="grid"><a class="card" href="lab-01/index.html"><span class="num">Lab 1</span>
+<b>Resume Writing &amp; LinkedIn for Industrial Engineers</b><span class="desc">Turn your skills into opportunities. Build a strong industrial-engineering resume and a sharp LinkedIn presence, then use AI to polish without losing your voice.</span>
+<span class="chips"><span>Career skills</span><span>Professional writing</span><span>E-communication</span></span>
+<span class="foot">No dataset · Assessment: Produce a complete, recruiter-ready application package and optimize your live LinkedIn profile.</span></a><a class="card" href="lab-02/index.html"><span class="num">Lab 2</span>
+<b>Building Inspiring Technical Presentations</b><span class="desc">An engineer who cannot communicate a solution rarely gets to implement it. Build presentations that move decision-makers with clear structure, clean slides, and honest data.</span>
+<span class="chips"><span>Communication</span><span>Slide design</span><span>Data storytelling</span></span>
+<span class="foot">No dataset · Assessment: Design, build, and deliver a focused 5-minute technical presentation with at least one data visualization.</span></a><a class="card" href="lab-03/index.html"><span class="num">Lab 3</span>
+<b>Generative AI &amp; Prompt Engineering (2026)</b><span class="desc">Generative AI is now a standard engineering tool. Map the 2026 landscape, master eight prompt patterns, and build IE-specific prompt recipes you can verify and reuse.</span>
+<span class="chips"><span>GenAI literacy</span><span>Prompt engineering</span><span>AI for IE workflows</span></span>
+<span class="foot">No dataset · Assessment: Solve three IE problems with three different prompt patterns, then build and test a custom IE assistant.</span></a></div><h3 class="part"><span>Part II</span> Documentation and Excel core</h3><p class="partlead">Document work in Word, Google Docs and Notion, then build formula-driven models and the charts engineers use every day.</p><div class="grid"><a class="card" href="lab-04/index.html"><span class="num">Lab 4</span>
+<b>Word, Google Docs &amp; Notion for Engineers</b><span class="desc">Good engineering needs good documentation. Compare three core tools and build real artifacts: a formatted technical report, equations, and a published project tracker.</span>
+<span class="chips"><span>Documentation</span><span>Collaboration</span><span>Project organization</span></span>
+<span class="foot">No dataset · Assessment: Build a documentation set demonstrating all three tools.</span></a><a class="card" href="lab-05/index.html"><span class="num">Lab 5</span>
+<b>Excel Foundations: Data, References &amp; Formulas</b><span class="desc">Excel is the foundation for computation in industrial engineering. Master referencing and core formulas here, because optimization, statistics, and dashboards all stand on this base.</span>
+<span class="chips"><span>Excel core</span><span>Cell referencing</span><span>Dynamic arrays</span></span>
+<span class="foot">3 data files · Assessment: Build a clean, formula-driven worker-performance analysis.</span></a><a class="card" href="lab-06/index.html"><span class="num">Lab 6</span>
+<b>Plotting &amp; Visualization in Excel</b><span class="desc">Visualization turns numbers into decisions. Cover the charts an industrial engineer reaches for daily, with worked examples you rebuild yourself.</span>
+<span class="chips"><span>Charts</span><span>SPC</span><span>Pareto &amp; Gantt</span></span>
+<span class="foot">7 data files · Assessment: Produce a four-chart visualization workbook from raw shop-floor data.</span></a></div><h3 class="part"><span>Part III</span> Excel for analytics, data and decisions</h3><p class="partlead">PivotTables, Power Query, SQLite, Solver optimisation, statistics and DOE, and engineering economy on shop-floor data.</p><div class="grid"><a class="card" href="lab-07/index.html"><span class="num">Lab 7</span>
+<b>PivotTables &amp; Dashboards</b><span class="desc">A PivotTable summarizes thousands of rows in seconds. Layer slicers and charts on top and you have a live dashboard. The fastest analytics skill an industrial engineer can own.</span>
+<span class="chips"><span>PivotTables</span><span>Slicers</span><span>KPI dashboards</span><span>OEE</span></span>
+<span class="foot">3 data files · Assessment: Build an interactive operations dashboard from the production and downtime logs.</span></a><a class="card" href="lab-08/index.html"><span class="num">Lab 8</span>
+<b>Power Query: Clean &amp; Automate Data</b><span class="desc">Real shop-floor data is messy. Power Query records your cleaning steps once and replays them on every refresh. The difference between an hour of manual cleanup and a single button press.</span>
+<span class="chips"><span>Power Query</span><span>ETL</span><span>Data cleaning</span><span>Automation</span></span>
+<span class="foot">8 data files · Assessment: Build a refreshable cleaning-and-combining pipeline with Power Query.</span></a><a class="card" href="lab-09/index.html"><span class="num">Lab 9</span>
+<b>SQLite for IE Data Analysis — Part 1: Querying &amp; Aggregation</b><span class="desc">When data outgrows a spreadsheet, SQL takes over. Part 1 covers what a database actually is and how one is designed, then uses SQLite as an analysis engine: select, filter, aggregate, and rank shop-floor data.</span>
+<span class="chips"><span>Database concepts</span><span>Data modelling</span><span>Keys &amp; relationships</span><span>SQL</span></span>
+<span class="foot">8 data files · Assessment: Answer five single-table business questions with SQL against shopfloor.db.</span></a><a class="card" href="lab-10/index.html"><span class="num">Lab 10</span>
+<b>SQLite for IE Data Analysis — Part 2: Joins &amp; Window Functions</b><span class="desc">Part 2 connects tables. Join production data to products, machines, and operators, then use window functions to build an in-database Pareto. This is where SQL becomes a real analysis tool.</span>
+<span class="chips"><span>JOIN</span><span>Multi-table analysis</span><span>Window functions</span><span>Pareto in SQL</span></span>
+<span class="foot">3 data files · Assessment: Answer four multi-table questions and build a scrap-cost Pareto in SQL.</span></a><a class="card" href="lab-11/index.html"><span class="num">Lab 11</span>
+<b>Optimization with Solver — Part 1: Product Mix &amp; Blending</b><span class="desc">Optimization is the heart of industrial engineering. Part 1 models the two most common maximize-profit and minimize-cost problems in Excel Solver, each fully worked.</span>
+<span class="chips"><span>Linear programming</span><span>Solver</span><span>Product mix</span><span>Blending</span></span>
+<span class="foot">8 data files · Assessment: Build and solve a three-product mix and an alloy-blending model.</span></a><a class="card" href="lab-12/index.html"><span class="num">Lab 12</span>
+<b>Optimization with Solver — Part 2: Transportation, Assignment &amp; Sensitivity</b><span class="desc">Part 2 covers the two network problems and how to read what Solver tells you back. Minimize shipping cost, assign workers one-to-one, and turn shadow prices into decisions.</span>
+<span class="chips"><span>Transportation</span><span>Assignment</span><span>Binary variables</span><span>Sensitivity analysis</span></span>
+<span class="foot">8 data files · Assessment: Solve a transportation and an assignment problem, then interpret a sensitivity report.</span></a><a class="card" href="lab-13/index.html"><span class="num">Lab 13</span>
+<b>Statistics &amp; Design of Experiments in Excel</b><span class="desc">Industrial engineers improve processes by testing ideas against data, not opinion. Use the Analysis ToolPak for descriptive stats, hypothesis tests, regression, and a full factorial DOE.</span>
+<span class="chips"><span>Descriptive stats</span><span>Hypothesis testing</span><span>Regression</span><span>DOE</span></span>
+<span class="foot">8 data files · Assessment: Run a full statistical workflow: describe, test, regress, and analyze a designed experiment.</span></a><a class="card" href="lab-14/index.html"><span class="num">Lab 14</span>
+<b>Engineering Economy in Excel</b><span class="desc">Every engineering decision is also an economic one. Use the time value of money and Excel&#x27;s financial functions to evaluate projects with NPV, IRR, depreciation, and loan analysis.</span>
+<span class="chips"><span>Time value of money</span><span>NPV / IRR</span><span>Depreciation</span><span>Loan amortization</span></span>
+<span class="foot">8 data files · Assessment: Evaluate real capital decisions with discounted cash-flow analysis.</span></a></div>
+</main>
+<footer class="site-foot"><div class="site-wrap">
+<p><b>CALIE 2026</b> · Computer Applications Lab for Industrial Engineers · Prepared by Dr. Ramiz Assaf, Department of Industrial Engineering, An-Najah National University, Nablus.</p>
+<p><a href="../labs/index.html">Labs</a> · <a href="../test-banks/index.html">Test banks</a> · <a href="../solutions/index.html">Solutions</a> · <a href="../about/index.html">About</a> · <a href="https://ramizassaf.github.io/industrial-engineering-lab/">IE Interactive Lab</a> · <a href="https://github.com/ramizassaf/calie-2026">Source on GitHub</a> · MIT License</p>
+</div></footer>
+</body>
+</html>

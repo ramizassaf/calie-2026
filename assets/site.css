@@ -1,0 +1,30 @@
+/* CALIE 2026 site chrome: header, footer, shared page parts */
+body{margin:0;background:#f7faf8}
+.site-wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.site-head{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #d7dee2;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.site-head .site-wrap{display:flex;align-items:center;gap:16px;min-height:62px;flex-wrap:wrap}
+.site-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#1F3A4D;margin-right:auto}
+.site-mark{width:36px;height:36px;border-radius:9px;background:#234F3B;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:19px;position:relative}
+.site-mark:after{content:"";position:absolute;top:5px;right:5px;width:7px;height:7px;border-radius:50%;background:#D98A29}
+.site-name{display:flex;flex-direction:column;line-height:1.15}.site-name b{font-size:16px;color:#234F3B}.site-name small{font-size:12px;color:#5b6670}
+.site-nav{display:flex;gap:4px;flex-wrap:wrap}
+.site-nav a{font-size:14.5px;font-weight:600;color:#1F3A4D;text-decoration:none;padding:8px 11px;border-radius:8px}
+.site-nav a:hover{background:#EAF3EE}
+.site-nav a[aria-current=page]{background:#234F3B;color:#fff}
+.site-toggle{display:none;font:inherit;font-size:14px;font-weight:600;border:1px solid #5DA382;background:#fff;color:#234F3B;border-radius:8px;padding:7px 12px;cursor:pointer}
+.site-head a:focus-visible,.site-toggle:focus-visible,.site-foot a:focus-visible{outline:3px solid #D98A29;outline-offset:2px}
+.site-foot{margin-top:48px;background:#1F3A4D;color:#cfdbe3;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:13.5px;line-height:1.6}
+.site-foot .site-wrap{padding-top:22px;padding-bottom:22px}.site-foot p{margin:0 0 6px}.site-foot b{color:#fff}.site-foot a{color:#fff}
+.calie{padding-top:22px!important}
+.calie .navbar{margin-bottom:0}
+.calie>.footer{display:none}
+@media (max-width:760px){
+ .site-toggle{display:block}
+ .site-nav{display:none;width:100%;flex-direction:column;padding:0 0 12px}
+ .site-nav.open{display:flex}
+ .site-nav a{padding:10px 12px}
+ .site-name small{display:none}
+ .calie table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .calie td,.calie th{overflow-wrap:anywhere}
+}
+@media print{.site-head,.site-foot{display:none}}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | CALIE 2026</title>
+<meta name="description" content="CALIE 2026: a 14-lab computer applications course for industrial engineering students, with datasets, test banks and worked solutions.">
+<link rel="stylesheet" href="../assets/calie.css">
+<style>
+.calie{max-width:1080px}
+.calie .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.calie a.card{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;background:#fff;transition:transform .08s,box-shadow .08s}
+.calie a.card:hover{transform:translateY(-2px);box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.calie a.card:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.calie .card .num{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--amber);font-weight:700}
+.calie .card b{font-size:16.5px;color:var(--green-dark);line-height:1.3}
+.calie .card .desc{font-size:14px;color:#3a4248}
+.calie .card .chips span{display:inline-block;font-size:11.5px;background:#eef2f0;color:var(--slate);border-radius:10px;padding:2px 8px;margin:0 4px 4px 0}
+.calie .card .foot{font-size:12.5px;color:var(--muted);border-top:1px solid var(--rule);padding-top:8px;margin-top:auto}
+.calie h3.part{margin:28px 0 4px;font-size:18px}.calie h3.part span{color:var(--amber);letter-spacing:1px;text-transform:uppercase;font-size:13px;margin-right:6px}
+.calie p.partlead{margin:0 0 12px;color:var(--muted)}
+.calie a.dataset{text-decoration:none}
+.calie .files td:last-child{white-space:nowrap}
+@media (max-width:600px){.calie .grid{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="site-head"><div class="site-wrap">
+<a class="site-brand" href="../index.html" aria-label="CALIE 2026 home"><span class="site-mark" aria-hidden="true">C</span><span class="site-name"><b>CALIE 2026</b><small>Computer Applications Lab for Industrial Engineers</small></span></a>
+<button class="site-toggle" type="button" aria-expanded="false" aria-controls="site-nav" onclick="var n=document.getElementById('site-nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
+<nav class="site-nav" id="site-nav" aria-label="Site"><a href="../labs/index.html">Labs</a><a href="../test-banks/index.html">Test banks</a><a href="../solutions/index.html">Solutions</a><a href="../datasets/index.html">Datasets</a><a href="../downloads/index.html">Downloads</a><a href="../about/index.html" aria-current="page">About</a></nav></div></header>
+<main class="calie site-main">
+<div class="hero"><div class="wk">About</div><h1>About CALIE 2026</h1>
+<p class="lead">A computer applications laboratory for second-year industrial engineering students at An-Najah National University.</p></div>
+<h2>The course</h2>
+<p>CALIE runs over 14 weeks. The first three labs build professional skills: a resume and LinkedIn profile, technical presentations, and generative AI used with a verification habit. The remaining eleven work on realistic shop-floor data: production logs, defect records, downtime, machine and operator tables, and capital projects.</p>
+<p>Every lab follows the same pattern: learning outcomes, a lesson with worked examples, downloadable data, and a practical task with deliverables and a weighted rubric. There are no recall quizzes inside the labs. The test banks on this site are for practice and for instructors who want Moodle questions.</p>
+<h2>Software you need</h2>
+<table><thead><tr><th>Software</th><th>Labs</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Microsoft Excel (Microsoft 365)</td><td>5 to 8, 11 to 14</td><td>Enable the Solver and Analysis ToolPak add-ins. Power Query is built in.</td></tr>
+<tr><td>Google Sheets</td><td>6 (extra)</td><td>Free with a Google account.</td></tr>
+<tr><td>Word, Google Docs, Notion</td><td>1, 4</td><td>Notion's free plan is enough.</td></tr>
+<tr><td>PowerPoint or Google Slides</td><td>2</td><td></td></tr>
+<tr><td>DB Browser for SQLite</td><td>9, 10</td><td>Free: <a href="https://sqlitebrowser.org/">sqlitebrowser.org</a></td></tr>
+<tr><td>A generative AI assistant</td><td>1 to 3</td><td>Any major tool. Check its data policy before pasting work data.</td></tr>
+</tbody></table>
+<h2>Answer keys</h2>
+<p>The test-bank pages, the CLOZE key and the solutions are public on this site. Use them for self-study. For graded work, draw on the Moodle copies and vary the numbers.</p>
+<h2>Notes on this edition</h2>
+<ul>
+<li>Lab 9 introduces database design (models, keys, normalisation) before querying. Its crow's-foot diagram puts the "many" symbol on the many side of each relationship.</li>
+<li>The Lab 10 solution reports the scrap-cost Pareto as 48.1%, 79.4% and 93.6% cumulative.</li>
+<li>Generative AI model names in Lab 3 reflect mid-2026 and will date.</li>
+</ul>
+<h2>Author</h2>
+<p>Prepared by <b>Dr. Ramiz Assaf</b>, Assistant Professor of Industrial Engineering, An-Najah National University, Nablus. More interactive material for industrial engineering is in the <a href="https://ramizassaf.github.io/industrial-engineering-lab/">IE Interactive Lab</a>.</p>
+<h2>License and source</h2>
+<p>Released under the MIT License. Source: <a href="https://github.com/ramizassaf/calie-2026">github.com/ramizassaf/calie-2026</a>.</p>
+</main>
+<footer class="site-foot"><div class="site-wrap">
+<p><b>CALIE 2026</b> · Computer Applications Lab for Industrial Engineers · Prepared by Dr. Ramiz Assaf, Department of Industrial Engineering, An-Najah National University, Nablus.</p>
+<p><a href="../labs/index.html">Labs</a> · <a href="../test-banks/index.html">Test banks</a> · <a href="../solutions/index.html">Solutions</a> · <a href="../about/index.html">About</a> · <a href="https://ramizassaf.github.io/industrial-engineering-lab/">IE Interactive Lab</a> · <a href="https://github.com/ramizassaf/calie-2026">Source on GitHub</a> · MIT License</p>
+</div></footer>
+</body>
+</html>
