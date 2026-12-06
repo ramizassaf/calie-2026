@@ -142,7 +142,16 @@
   padding:10px 14px; font-family:"SF Mono",Consolas,monospace; font-size:14px; margin:10px 0;
   color:var(--slate); white-space:pre-wrap; }
 
-.calie a.dataset{text-decoration:none}.calie a.dataset:hover{background:#dff0e7}</style>
+.calie a.dataset{text-decoration:none}.calie a.dataset:hover{background:#dff0e7}
+.calie .refs{margin:30px 0 0;padding:18px 22px;border:1px solid var(--rule);border-radius:10px;background:#fbfcfb}
+.calie .refs h2{margin:0 0 10px;font-size:19px;border:0;padding:0}
+.calie .refs ol{margin:0;padding-left:22px}
+.calie .refs li{margin:0 0 10px;font-size:14px;line-height:1.5}
+.calie .refs .apa{display:block;color:#222629}
+.calie .refs .apa a{color:var(--blue);word-break:break-all}
+.calie .refs .note{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.calie .cite{color:var(--muted);white-space:nowrap}
+</style>
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 </head>
@@ -153,7 +162,7 @@
 <nav class="site-nav" id="site-nav" aria-label="Site"><a href="../../labs/index.html" aria-current="page">Labs</a><a href="../../test-banks/index.html">Test banks</a><a href="../../solutions/index.html">Solutions</a><a href="../../datasets/index.html">Datasets</a><a href="../../downloads/index.html">Downloads</a><a href="../../about/index.html">About</a></nav></div></header>
 <div class="calie">
   <div class="hero">
-    <div class="wk">Lab 11 of 14 &nbsp;·&nbsp; CALIE 2026</div>
+    <div class="wk">Lab 11 of 19 &nbsp;·&nbsp; CALIE 2026</div>
     <h1>Optimization with Solver — Part 1: Product Mix &amp; Blending</h1>
     <p class="lead">Optimization is the heart of industrial engineering. Part 1 models the two most common maximize-profit and minimize-cost problems in Excel Solver, each fully worked.</p>
     <div class="meta">Computer Applications Lab for Industrial Engineers &nbsp;·&nbsp; An-Najah National University</div>
@@ -166,7 +175,7 @@
     <ul><li>Enable Solver and structure a model (variables, objective, constraints).</li><li>Solve a product-mix LP and identify binding constraints.</li><li>Solve a blending LP meeting spec minimums at least cost.</li><li>Choose the correct solving engine.</li></ul>
   </div>
 
-  <p class="ds-line">This week's files (in the <code>datasets</code> folder): <a class="dataset" href="datasets/S10.1_productmix.csv" download>S10.1_productmix.csv</a> <a class="dataset" href="datasets/S10.1_productmix_limits.csv" download>S10.1_productmix_limits.csv</a> <a class="dataset" href="datasets/S10.2_blending_ingredients.csv" download>S10.2_blending_ingredients.csv</a> <a class="dataset" href="datasets/S10.2_blending_requirements.csv" download>S10.2_blending_requirements.csv</a> <a class="dataset" href="datasets/EX10.1_productmix3.csv" download>EX10.1_productmix3.csv</a> <a class="dataset" href="datasets/EX10.1_productmix3_limits.csv" download>EX10.1_productmix3_limits.csv</a> <a class="dataset" href="datasets/EX10.2_alloy_blend.csv" download>EX10.2_alloy_blend.csv</a> <a class="dataset" href="datasets/EX10.2_alloy_spec.csv" download>EX10.2_alloy_spec.csv</a></p>
+  <p class="ds-line">This week's files (in the <code>datasets</code> folder): <a class="dataset" href="datasets/S10.1_productmix.csv" download>S10.1_productmix.csv</a> <a class="dataset" href="datasets/S10.1_productmix_limits.csv" download>S10.1_productmix_limits.csv</a> <a class="dataset" href="datasets/S10.2_blending_ingredients.csv" download>S10.2_blending_ingredients.csv</a> <a class="dataset" href="datasets/S10.2_blending_requirements.csv" download>S10.2_blending_requirements.csv</a> <a class="dataset" href="datasets/EX10.1_productmix3.csv" download>EX10.1_productmix3.csv</a> <a class="dataset" href="datasets/EX10.1_productmix3_limits.csv" download>EX10.1_productmix3_limits.csv</a> <a class="dataset" href="datasets/EX10.2_alloy_blend.csv" download>EX10.2_alloy_blend.csv</a> <a class="dataset" href="datasets/EX10.2_alloy_spec.csv" download>EX10.2_alloy_spec.csv</a><br><span class="gh">All files for this lab are in the repository: <a href="https://github.com/ramizassaf/calie-2026/tree/main/labs/lab-11/datasets">github.com/ramizassaf/calie-2026/tree/main/labs/lab-11/datasets</a></span></p>
 
   
 <h2>11.1 Turn on Solver</h2>
@@ -221,6 +230,8 @@ subject to   corn+soy+fish+premix = 1000
       <tbody><tr><td>Model structure</td><td>Variables, objective, constraints laid out cleanly.</td><td>25%</td></tr><tr><td>Product-mix solution</td><td>Correct optimum + binding constraints.</td><td>25%</td></tr><tr><td>Blending solution</td><td>Meets specs; least cost; correct units.</td><td>25%</td></tr><tr><td>Engine & setup</td><td>Simplex LP, non-negativity set.</td><td>15%</td></tr><tr><td>Interpretation</td><td>Binding constraints explained.</td><td>10%</td></tr></tbody>
     </table>
   </div>
+
+<div class="refs"><h2>References and further reading</h2><ol><li><span class="apa">Dantzig, G. B. (1963). <i>Linear programming and extensions</i>. Princeton University Press.</span><span class="note">Linear programming and the simplex method, the theory behind Solver&rsquo;s Simplex LP engine.</span></li><li><span class="apa">Hillier, F. S., &amp; Lieberman, G. J. (2021). <i>Introduction to operations research</i> (11th ed.). McGraw-Hill Education.</span><span class="note">Product-mix and blending formulations, sensitivity analysis and shadow prices.</span></li><li><span class="apa">Ragsdale, C. T. (2022). <i>Spreadsheet modeling and decision analysis: A practical introduction to business analytics</i> (9th ed.). Cengage Learning.</span><span class="note">Spreadsheet layout for LP models and reading the Solver sensitivity report.</span></li></ol></div>
 
   <div class="navbar">
     <a href="../lab-10/index.html">&larr; Lab 10</a>

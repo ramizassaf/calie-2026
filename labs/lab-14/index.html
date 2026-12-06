@@ -142,7 +142,16 @@
   padding:10px 14px; font-family:"SF Mono",Consolas,monospace; font-size:14px; margin:10px 0;
   color:var(--slate); white-space:pre-wrap; }
 
-.calie a.dataset{text-decoration:none}.calie a.dataset:hover{background:#dff0e7}</style>
+.calie a.dataset{text-decoration:none}.calie a.dataset:hover{background:#dff0e7}
+.calie .refs{margin:30px 0 0;padding:18px 22px;border:1px solid var(--rule);border-radius:10px;background:#fbfcfb}
+.calie .refs h2{margin:0 0 10px;font-size:19px;border:0;padding:0}
+.calie .refs ol{margin:0;padding-left:22px}
+.calie .refs li{margin:0 0 10px;font-size:14px;line-height:1.5}
+.calie .refs .apa{display:block;color:#222629}
+.calie .refs .apa a{color:var(--blue);word-break:break-all}
+.calie .refs .note{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.calie .cite{color:var(--muted);white-space:nowrap}
+</style>
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 </head>
@@ -153,7 +162,7 @@
 <nav class="site-nav" id="site-nav" aria-label="Site"><a href="../../labs/index.html" aria-current="page">Labs</a><a href="../../test-banks/index.html">Test banks</a><a href="../../solutions/index.html">Solutions</a><a href="../../datasets/index.html">Datasets</a><a href="../../downloads/index.html">Downloads</a><a href="../../about/index.html">About</a></nav></div></header>
 <div class="calie">
   <div class="hero">
-    <div class="wk">Lab 14 of 14 &nbsp;·&nbsp; CALIE 2026</div>
+    <div class="wk">Lab 14 of 19 &nbsp;·&nbsp; CALIE 2026</div>
     <h1>Engineering Economy in Excel</h1>
     <p class="lead">Every engineering decision is also an economic one. Use the time value of money and Excel&#x27;s financial functions to evaluate projects with NPV, IRR, depreciation, and loan analysis.</p>
     <div class="meta">Computer Applications Lab for Industrial Engineers &nbsp;·&nbsp; An-Najah National University</div>
@@ -166,7 +175,7 @@
     <ul><li>Apply NPV, IRR, and payback to a project decision.</li><li>Compare projects, including unequal lives.</li><li>Build depreciation schedules (SLN, DDB, SYD).</li><li>Construct a loan amortization table.</li></ul>
   </div>
 
-  <p class="ds-line">This week's files (in the <code>datasets</code> folder): <a class="dataset" href="datasets/S12.1_cashflows.csv" download>S12.1_cashflows.csv</a> <a class="dataset" href="datasets/S12.2_two_projects.csv" download>S12.2_two_projects.csv</a> <a class="dataset" href="datasets/S12.3_depreciation_asset.csv" download>S12.3_depreciation_asset.csv</a> <a class="dataset" href="datasets/S12.4_loan_inputs.csv" download>S12.4_loan_inputs.csv</a> <a class="dataset" href="datasets/EX12.1_cashflows.csv" download>EX12.1_cashflows.csv</a> <a class="dataset" href="datasets/EX12.2_replacement.csv" download>EX12.2_replacement.csv</a> <a class="dataset" href="datasets/EX12.3_capital_projects.csv" download>EX12.3_capital_projects.csv</a> <a class="dataset" href="datasets/EX12.4_depreciation.csv" download>EX12.4_depreciation.csv</a></p>
+  <p class="ds-line">This week's files (in the <code>datasets</code> folder): <a class="dataset" href="datasets/S12.1_cashflows.csv" download>S12.1_cashflows.csv</a> <a class="dataset" href="datasets/S12.2_two_projects.csv" download>S12.2_two_projects.csv</a> <a class="dataset" href="datasets/S12.3_depreciation_asset.csv" download>S12.3_depreciation_asset.csv</a> <a class="dataset" href="datasets/S12.4_loan_inputs.csv" download>S12.4_loan_inputs.csv</a> <a class="dataset" href="datasets/EX12.1_cashflows.csv" download>EX12.1_cashflows.csv</a> <a class="dataset" href="datasets/EX12.2_replacement.csv" download>EX12.2_replacement.csv</a> <a class="dataset" href="datasets/EX12.3_capital_projects.csv" download>EX12.3_capital_projects.csv</a> <a class="dataset" href="datasets/EX12.4_depreciation.csv" download>EX12.4_depreciation.csv</a><br><span class="gh">All files for this lab are in the repository: <a href="https://github.com/ramizassaf/calie-2026/tree/main/labs/lab-14/datasets">github.com/ramizassaf/calie-2026/tree/main/labs/lab-14/datasets</a></span></p>
 
   
 <h2>14.1 Money has a time value</h2>
@@ -229,10 +238,12 @@ Principal portion =PPMT(7.5%/12, period, 5*12, -120000)</pre>
     </table>
   </div>
 
+<div class="refs"><h2>References and further reading</h2><ol><li><span class="apa">Park, C. S. (2016). <i>Contemporary engineering economics</i> (6th ed.). Pearson.</span><span class="note">Time value of money, NPV, IRR, depreciation and replacement analysis.</span></li><li><span class="apa">Blank, L., &amp; Tarquin, A. (2024). <i>Engineering economy</i> (9th ed.). McGraw Hill.</span><span class="note">Spreadsheet functions for engineering economy and the comparison of alternatives.</span></li><li><span class="apa">Winston, W. L. (2022). <i>Microsoft Excel data analysis and business modeling (Office 2021 and Microsoft 365)</i> (7th ed.). Microsoft Press.</span><span class="note">Excel financial functions (NPV, IRR, PMT) and their timing conventions.</span></li></ol></div>
+
   <div class="navbar">
     <a href="../lab-13/index.html">&larr; Lab 13</a>
     <a href="../index.html">All labs</a>
-    <span class="disabled">End &rarr;</span>
+    <a href="../lab-15/index.html">Lab 15 &rarr;</a>
   </div>
   <div class="footer">CALIE 2026 Edition · Prepared by Dr. Ramiz Assaf · Department of Industrial Engineering</div>
 </div>

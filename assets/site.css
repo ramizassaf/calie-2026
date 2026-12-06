@@ -25,6 +25,7 @@ body{margin:0;background:#f7faf8}
  .site-nav a{padding:10px 12px}
  .site-name small{display:none}
  .calie table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .calie .formula,.calie pre{overflow-wrap:anywhere}
  .calie td,.calie th{overflow-wrap:anywhere}
 }
 @media print{.site-head,.site-foot{display:none}}
