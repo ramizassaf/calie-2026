@@ -4,6 +4,10 @@ A 14-lab computer applications course for second-year industrial engineering stu
 
 Website: https://ramizassaf.github.io/calie-2026/
 
+## The book
+
+[Download the lab book (PDF)](https://ramizassaf.github.io/calie-2026/downloads/CALIE_2026_Lab_Book.pdf): a designed cover, contents, all 14 labs with their assessments, and 307 questions and problems (review questions, data problems, challenge problems, self-checks and analytical exercises), plus a dataset index, software setup and a quick reference. The book prints no answers; an instructor key is available from the author.
+
 ## Contents
 
 | Part | Labs |
@@ -44,4 +48,11 @@ The answer keys and solutions are public on this site.
 
 ## Author and license
 
-Prepared by Dr. Ramiz Assaf, Department of Industrial Engineering, An-Najah National University. Part of the [IE Interactive Lab](https://ramizassaf.github.io/industrial-engineering-lab/). Released under the MIT License.
+Prepared by Dr. Ramiz Assaf, Department of Industrial Engineering, An-Najah National University. Part of the [IE Interactive Lab](https://ramizassaf.github.io/industrial-engineering-lab/).
+
+Copyright © 2026 Ramiz Assaf.
+
+- **Text, figures and questions** (lab pages, the book, test banks, solutions): [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+- **Code and data** (SQL scripts, `shopfloor.db`, datasets, website source): MIT License. See [LICENSE](LICENSE).
+
+Suggested citation: Assaf, R. (2026). *Computer Applications Lab for Industrial Engineers* (CALIE 2026 ed.). An-Najah National University. https://ramizassaf.github.io/calie-2026/
