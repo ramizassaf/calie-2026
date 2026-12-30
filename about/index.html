@@ -30,36 +30,33 @@
 <header class="site-head"><div class="site-wrap">
 <a class="site-brand" href="../index.html" aria-label="CALIE 2026 home"><span class="site-mark" aria-hidden="true">C</span><span class="site-name"><b>CALIE 2026</b><small>Computer Applications Lab for Industrial Engineers</small></span></a>
 <button class="site-toggle" type="button" aria-expanded="false" aria-controls="site-nav" onclick="var n=document.getElementById('site-nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
-<nav class="site-nav" id="site-nav" aria-label="Site"><a href="../labs/index.html">Labs</a><a href="../test-banks/index.html">Test banks</a><a href="../solutions/index.html">Solutions</a><a href="../datasets/index.html">Datasets</a><a href="../downloads/index.html">Downloads</a><a href="../about/index.html" aria-current="page">About</a></nav></div></header>
+<nav class="site-nav" id="site-nav" aria-label="Site"><a href="../labs/index.html">Labs</a><a href="../ai/index.html">AI rules</a><a href="../test-banks/index.html">Test banks</a><a href="../solutions/index.html">Solutions</a><a href="../datasets/index.html">Datasets</a><a href="../downloads/index.html">Downloads</a><a href="../about/index.html" aria-current="page">About</a></nav></div></header>
 <main class="calie site-main">
 <div class="hero"><div class="wk">About</div><h1>About CALIE 2026</h1>
 <p class="lead">A computer applications laboratory for second-year industrial engineering students at An-Najah National University.</p></div>
 <h2>The course</h2>
-<p>CALIE runs over 14 weeks. The first three labs build professional skills: a resume and LinkedIn profile, technical presentations, and generative AI used with a verification habit. The remaining eleven work on realistic shop-floor data: production logs, defect records, downtime, machine and operator tables, and capital projects.</p>
-<p>Five extension labs (15 to 19) extend the course for a second semester or for self-study: demand forecasting, Monte Carlo risk analysis, project scheduling with CPM and PERT, business intelligence with Power BI, DAX and Tableau, and data analysis in Python. Every lab ends with an annotated reference list; the full list is on the <a href="../references/index.html">references page</a>.</p>
-<p>Every lab follows the same pattern: learning outcomes, a lesson with worked examples, downloadable data, and a practical task with deliverables and a weighted rubric. There are no recall quizzes inside the labs. The test banks on this site are for practice and for instructors who want Moodle questions.</p>
+<p>CALIE runs over 14 weeks. Labs 1 to 3 build professional skills: a resume and LinkedIn profile, technical presentations, and technical documentation. Labs 4 to 14 work on real public data: a milling machine's failure records (AI4I 2020), a steel plant's electricity readings, a UK wholesaler's transactions, a supply chain's order lines (DataCo), steel plate defects and concrete strength tests. Solver, engineering economy and CPM keep small teaching models where real data add nothing.</p>
+<p>Five extension labs (15 to 19) cover forecasting, Monte Carlo risk, project scheduling, Power BI and Tableau, and Python.</p>
+<p>Every lab follows one pattern: learning outcomes, a data box, the lesson, a guided activity with checkpoints, an AI activity, common mistakes, an exit ticket, and an assessment with a rubric. Generative AI is part of every lab; the shared rules are on the <a href="../ai/index.html">AI rules page</a>.</p>
 <h2>Software you need</h2>
 <table><thead><tr><th>Software</th><th>Labs</th><th>Notes</th></tr></thead><tbody>
-<tr><td>Microsoft Excel (Microsoft 365)</td><td>5 to 8, 11 to 14</td><td>Enable the Solver and Analysis ToolPak add-ins. Power Query is built in.</td></tr>
-<tr><td>Google Sheets</td><td>6 (extra)</td><td>Free with a Google account.</td></tr>
-<tr><td>Word, Google Docs, Notion</td><td>1, 4</td><td>Notion's free plan is enough.</td></tr>
+<tr><td>Microsoft Excel (Microsoft 365)</td><td>4 to 8, 11 to 16</td><td>Solver and Analysis ToolPak add-ins. GROUPBY, PIVOTBY and the Copilot agent need Microsoft 365.</td></tr>
+<tr><td>Word, Google Docs, Notion</td><td>1, 3</td><td>Notion's free plan is enough.</td></tr>
 <tr><td>PowerPoint or Google Slides</td><td>2</td><td></td></tr>
-<tr><td>DB Browser for SQLite</td><td>9, 10</td><td>Free: <a href="https://sqlitebrowser.org/">sqlitebrowser.org</a></td></tr>
-<tr><td>A generative AI assistant</td><td>1 to 3</td><td>Any major tool. Check its data policy before pasting work data.</td></tr>
-<tr><td>Microsoft Excel</td><td>15, 16, 17</td><td>Forecast Sheet, Solver and the statistical functions.</td></tr>
+<tr><td>DB Browser for SQLite</td><td>9, 10, 16</td><td>Free: <a href="https://sqlitebrowser.org/">sqlitebrowser.org</a></td></tr>
+<tr><td>A generative AI assistant</td><td>All</td><td>Copilot in Microsoft 365 where available; any major assistant otherwise.</td></tr>
 <tr><td>ProjectLibre</td><td>17</td><td>Free: <a href="https://www.projectlibre.com/">projectlibre.com</a></td></tr>
-<tr><td>Power BI Desktop or Tableau Public</td><td>18</td><td>Power BI Desktop is free on Windows; Tableau Public is free on Windows and macOS.</td></tr>
-<tr><td>Python (Google Colab or Anaconda)</td><td>19</td><td>Colab runs in the browser with nothing to install.</td></tr>
+<tr><td>Power BI Desktop or Tableau Public</td><td>18</td><td>Power BI Desktop is free on Windows; Tableau Public on Windows and macOS.</td></tr>
+<tr><td>Google Colab</td><td>19</td><td>Runs in the browser; the notebook reads the data straight from Kaggle.</td></tr>
 </tbody></table>
-<h2>References</h2>
-<p>The course draws on 55 sources, listed on the <a href="../references/index.html">references page</a> and at the end of each lab.</p>
+<h2>Data</h2>
+<p>The six public datasets are used under their licences (CC BY 4.0 on UCI and Mendeley; CC0 on Kaggle for most) and credited on every page that uses them. The copies on this site are byte-identical to the Kaggle files, or marked as derived in their data cards, so that the checkpoints and answer keys stay valid if a Kaggle owner edits a file.</p>
 <h2>Answer keys</h2>
-<p>The test-bank pages, the CLOZE key and the solutions are public on this site. Use them for self-study. For graded work, draw on the Moodle copies and vary the numbers.</p>
+<p>Exit-ticket answers and guided-activity checkpoints are public on this site. Answers to the book's questions and problems, solutions to the graded assessments and the teaching notes are in the instructor guide and key, available from the author.</p>
 <h2>Notes on this edition</h2>
 <ul>
-<li>Lab 9 introduces database design (models, keys, normalisation) before querying. Its crow's-foot diagram puts the "many" symbol on the many side of each relationship.</li>
-<li>The Lab 10 solution reports the scrap-cost Pareto as 48.1%, 79.4% and 93.6% cumulative.</li>
-<li>Generative AI model names in Lab 3 reflect mid-2026 and will date.</li>
+<li>Version 2 (December 2026) moved the data labs onto public datasets, added guided activities, AI activities and exit tickets to every lab, replaced the separate AI lab with course-wide AI rules, and split Excel into two labs.</li>
+<li>Lab numbers 3 to 5 changed: Lab 3 is documentation (formerly Lab 4), Lab 4 is Excel I (formerly Lab 5) and Lab 5 is the new Excel II.</li>
 </ul>
 <h2>Author</h2>
 <p>Prepared by <b>Dr. Ramiz Assaf</b>, Assistant Professor of Industrial Engineering, An-Najah National University, Nablus. More interactive material for industrial engineering is in the <a href="https://ramizassaf.github.io/industrial-engineering-lab/">IE Interactive Lab</a>.</p>

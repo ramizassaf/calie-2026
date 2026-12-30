@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Working with AI | CALIE 2026</title>
+<meta name="description" content="CALIE 2026: a 19-lab computer applications course for industrial engineering students, with datasets, test banks and worked solutions.">
+<link rel="stylesheet" href="../assets/calie.css">
+<style>
+.calie{max-width:1080px}
+.calie .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.calie a.card{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;background:#fff;transition:transform .08s,box-shadow .08s}
+.calie a.card:hover{transform:translateY(-2px);box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.calie a.card:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.calie .card .num{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--amber);font-weight:700}
+.calie .card b{font-size:16.5px;color:var(--green-dark);line-height:1.3}
+.calie .card .desc{font-size:14px;color:#3a4248}
+.calie .card .chips span{display:inline-block;font-size:11.5px;background:#eef2f0;color:var(--slate);border-radius:10px;padding:2px 8px;margin:0 4px 4px 0}
+.calie .card .foot{font-size:12.5px;color:var(--muted);border-top:1px solid var(--rule);padding-top:8px;margin-top:auto}
+.calie h3.part{margin:28px 0 4px;font-size:18px}.calie h3.part span{color:var(--amber);letter-spacing:1px;text-transform:uppercase;font-size:13px;margin-right:6px}
+.calie p.partlead{margin:0 0 12px;color:var(--muted)}
+.calie a.dataset{text-decoration:none}
+.calie .files td:last-child{white-space:nowrap}
+@media (max-width:600px){.calie .grid{grid-template-columns:1fr}}
+
+.calie .refs{margin:30px 0 0;padding:18px 22px;border:1px solid var(--rule);border-radius:10px;background:#fbfcfb}
+.calie .refs h2{margin:0 0 10px;font-size:19px;border:0;padding:0}
+.calie .refs ol{margin:0;padding-left:22px}
+.calie .refs li{margin:0 0 10px;font-size:14px;line-height:1.5}
+.calie .refs .apa{display:block;color:#222629}
+.calie .refs .apa a{color:var(--blue);word-break:break-all}
+.calie .refs .note{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.calie .cite{color:var(--muted);white-space:nowrap}
+</style>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="site-head"><div class="site-wrap">
+<a class="site-brand" href="../index.html" aria-label="CALIE 2026 home"><span class="site-mark" aria-hidden="true">C</span><span class="site-name"><b>CALIE 2026</b><small>Computer Applications Lab for Industrial Engineers</small></span></a>
+<button class="site-toggle" type="button" aria-expanded="false" aria-controls="site-nav" onclick="var n=document.getElementById('site-nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
+<nav class="site-nav" id="site-nav" aria-label="Site"><a href="../labs/index.html">Labs</a><a href="../ai/index.html" aria-current="page">AI rules</a><a href="../test-banks/index.html">Test banks</a><a href="../solutions/index.html">Solutions</a><a href="../datasets/index.html">Datasets</a><a href="../downloads/index.html">Downloads</a><a href="../about/index.html">About</a></nav></div></header>
+<main class="calie site-main">
+<div class="hero"><div class="wk">For every lab</div><h1>Working with AI in this course</h1><p class="lead">The rules every lab's AI activity follows: choosing a tool, prompting with context, grounding, supervising agents, verifying, and disclosing.</p></div>
+<p>This book has no separate AI lab. Generative AI is part of the work in every lab, the same way Excel is, so every lab has one AI activity on its own task, and every activity ends by checking the AI's output against a number you computed yourself. This section gives the rules those activities share. Read it before Lab 1 and come back to it whenever an activity says "apply the AI working rules".</p>
+
+<h2>1. Know what kind of tool you are using</h2>
+<table><thead><tr><th style="width:24%">Tier</th><th>What it is good for</th><th style="width:34%">Examples, December 2026</th></tr></thead><tbody>
+<tr><td>Frontier reasoning models</td><td>Multi-step analysis, writing and checking code, long documents. Slower and costlier; most offer a reasoning-effort setting.</td><td>OpenAI GPT-6 family, Anthropic Claude 5 family, Google Gemini 4 family</td></tr>
+<tr><td>Fast models</td><td>Short drafts, rewording, quick explanations.</td><td>The smaller models in the same families</td></tr>
+<tr><td>Open-weight models</td><td>Running on your own machine or server, so confidential data stay inside.</td><td>Llama, Qwen, DeepSeek, Mistral</td></tr>
+<tr><td>Assistants inside tools</td><td>Work where your data already are.</td><td>Copilot in Excel, Word and Power BI; Gemini in Colab and Docs; Notion AI; Tableau Agent</td></tr>
+</tbody></table>
+<p>Model names change every few months; the course website keeps a dated list. What does not change is the habit this book teaches: decide what the tool is good for, then check what it gives you.</p>
+
+<h2>2. Prompt with context, not tricks</h2>
+<p>A good prompt gives the <b>context</b> (who you are, what the data are), the <b>task</b>, the <b>constraints</b> (units, method, what not to do) and the <b>format</b> of the answer. Add one or two examples of the output you want, give the actual data or table rather than a description of it, and ask the assistant to show its working so that you can check it.</p>
+<p>Older guides teach "think step by step" as the key technique. Tests on 2025 models found that it adds little to models that already reason before answering, while it makes responses slower and longer (Meincke et al., 2025). With a reasoning model, raise its reasoning-effort setting for hard problems instead, and spend your effort on the context.</p>
+
+<h2>3. Ground every factual answer</h2>
+<table><thead><tr><th style="width:28%">Way to ground</th><th>What it does</th><th style="width:32%">What can still go wrong</th></tr></thead><tbody>
+<tr><td>Upload the file and let it run code</td><td>The assistant computes on your data instead of guessing.</td><td>Wrong date format, wrong grain, rows silently dropped.</td></tr>
+<tr><td>Connectors (MCP)</td><td>The Model Context Protocol links an assistant to tools and data such as a drive, a database or a calendar.</td><td>It can read, and sometimes change, more than you intended.</td></tr>
+<tr><td>Web search and deep research</td><td>It reads current sources and cites them.</td><td>Citations that do not say what the text claims.</td></tr>
+<tr><td>Your own document in the prompt</td><td>Answers come from the text you supplied.</td><td>It fills gaps from general knowledge without saying so.</td></tr>
+</tbody></table>
+
+<h2>4. Supervise agents</h2>
+<p>An <b>agent</b> plans several steps and carries them out: the Excel agent builds sheets and charts, coding agents write and run programs, browser agents fill in forms. Microsoft reported that its Excel agent completed 57.2% of the tasks in the SpreadsheetBench benchmark, which is impressive and also means many multi-step tasks still end with an error. When you let an agent act:</p>
+<ol>
+<li>Read its plan before you approve it (Plan mode in Excel).</li>
+<li>Limit its scope: one sheet, one folder, a copy of the data.</li>
+<li>Keep a log of what it changed.</li>
+<li>Check at least three numbers against values you computed independently.</li>
+<li>Never let it take an action you cannot undo (sending, deleting, paying) without your review.</li>
+</ol>
+
+<h2>5. Verify before you use</h2>
+<p>Every AI activity in this book ends with the same four checks:</p>
+<ol>
+<li><b>Recompute one number</b> another way: a checkpoint from the activity, a PivotTable, a hand calculation.</li>
+<li><b>Check units, grain and dates</b>: kWh against kW, order lines against orders, day/month against month/day.</li>
+<li><b>Open every reference</b> it cites and confirm that it exists and says what is claimed.</li>
+<li><b>Ask what it assumed</b>, then decide whether the assumption holds for your problem.</li>
+</ol>
+
+<h2>6. Course policy and disclosure</h2>
+<p>Each lab assessment says what AI use is allowed. Unless it says otherwise, you may use AI to explain, draft and write code, and you must disclose it. Add this statement to every submission:</p>
+<div class="formula">AI use statement
+Tool(s) and model:            e.g. Copilot in Excel (agent mode); ChatGPT, GPT-6 family
+What I used it for:           e.g. first draft of the PivotTable sheet; M code for step 4
+What I checked and how:       e.g. January total against my GROUPBY checkpoint; traced 3 formulas
+What I changed:               e.g. fixed date parsing; removed hard-coded limits
+Prompts and outputs:          in the AI log sheet / appendix</div>
+<p>Submitting AI output you have not checked, or hiding AI use, is treated under the university's academic integrity rules.</p>
+<h2>7. Data, privacy and the law</h2>
+<p>Do not paste personal data, passwords or a company's confidential data into a public assistant; use an approved enterprise tool or an open-weight model on your own machine. Rules on AI are arriving fast. The EU AI Act, for example, has required organisations that use AI to ensure their staff are AI-literate since February 2025. Employers will expect you to know your tools' limits as well as their uses.</p>
+<h2>The AI log</h2>
+<p>Every lab assessment asks for an AI log: one row per prompt that mattered.</p>
+<table><thead><tr><th>Lab and step</th><th>Tool</th><th>Prompt (short)</th><th>What it returned</th><th>How I checked</th><th>Verdict</th></tr></thead><tbody>
+<tr><td>4, Activity 4B</td><td>Copilot in Excel</td><td>Count power failures and state the rule</td><td>95; 3,500 to 9,000 W</td><td>Checkpoint 4A step 6</td><td>Correct</td></tr>
+<tr><td>5, Activity 5B</td><td>Excel agent</td><td>Monthly energy by load type</td><td>Sheet + chart</td><td>January total vs GROUPBY</td><td>Wrong: dates parsed as month/day</td></tr>
+</tbody></table>
+<h2>Sources</h2><div class="refs"><ol><li><span class="apa">Meincke, L., Mollick, E. R., Mollick, L., &amp; Shapiro, D. (2025). <i>Prompting science report 2: The decreasing value of chain of thought in prompting</i> (Wharton School Research Paper). SSRN. <a href="https://doi.org/10.2139/ssrn.5285532">https://doi.org/10.2139/ssrn.5285532</a></span></li><li><span class="apa">Ji, Z., Lee, N., Frieske, R., Yu, T., Su, D., Xu, Y., et al. (2023). Survey of hallucination in natural language generation. <i>ACM Computing Surveys</i>, <i>55</i>(12), Article 248. <a href="https://doi.org/10.1145/3571730">https://doi.org/10.1145/3571730</a></span></li><li><span class="apa">National Institute of Standards and Technology. (2023). <i>Artificial intelligence risk management framework (AI RMF 1.0)</i> (NIST AI 100-1). U.S. Department of Commerce. <a href="https://doi.org/10.6028/NIST.AI.100-1">https://doi.org/10.6028/NIST.AI.100-1</a></span></li><li><span class="apa">Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N., et al. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. <i>Advances in Neural Information Processing Systems</i>, <i>33</i>, 9459&ndash;9474. <a href=""></a></span></li><li><span class="apa">White, J., Fu, Q., Hays, S., Sandborn, M., Olea, C., Gilbert, H., Elnashar, A., Spencer-Smith, J., &amp; Schmidt, D. C. (2023). <i>A prompt pattern catalog to enhance prompt engineering with ChatGPT</i> (arXiv:2302.11382). arXiv. <a href="https://doi.org/10.48550/arXiv.2302.11382">https://doi.org/10.48550/arXiv.2302.11382</a></span></li></ol></div>
+</main>
+<footer class="site-foot"><div class="site-wrap">
+<p><b>CALIE 2026</b> · Computer Applications Lab for Industrial Engineers · Prepared by Dr. Ramiz Assaf, Department of Industrial Engineering, An-Najah National University, Nablus.</p>
+<p><a href="../labs/index.html">Labs</a> · <a href="../test-banks/index.html">Test banks</a> · <a href="../solutions/index.html">Solutions</a> · <a href="../about/index.html">About</a> · <a href="https://ramizassaf.github.io/industrial-engineering-lab/">IE Interactive Lab</a> · <a href="https://github.com/ramizassaf/calie-2026">Source on GitHub</a> · Text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code and data MIT</p>
+</div></footer>
+</body>
+</html>

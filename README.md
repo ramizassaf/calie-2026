@@ -1,55 +1,52 @@
 # CALIE 2026: Computer Applications Lab for Industrial Engineers
 
-A 19-lab computer applications course for industrial engineering students at An-Najah National University: 14 core labs plus 5 extension labs. Each lab has learning outcomes, a lesson with worked examples, downloadable data, a practical assessment with a weighted rubric, and an annotated reference list (55 verified sources in APA style, listed on the [references page](https://ramizassaf.github.io/calie-2026/references/)).
+A 19-lab computer applications course for industrial engineering students at An-Najah National University: 14 core labs plus 5 extension labs. Version 2 (December 2026) runs the data labs on six well-known public datasets, adds a guided activity with checkpoints, an AI activity, common mistakes and an exit ticket to every lab, and replaces the separate AI lab with course-wide [AI rules](https://ramizassaf.github.io/calie-2026/ai/).
 
 Website: https://ramizassaf.github.io/calie-2026/
 
-## Data files
+## Data
 
-Every dataset is in this repository under `labs/lab-NN/datasets/` ([browse](https://github.com/ramizassaf/calie-2026/tree/main/labs)). The [datasets page](https://ramizassaf.github.io/calie-2026/datasets/) lists all of them with download and GitHub links, and each lab page and the book link to their own files.
+The labs use six public datasets. Each has a Kaggle page and a pinned, no-login copy in [`data/`](data/) with a README data card (columns, units, known issues, licence and citation):
+
+| Dataset | Kaggle | Rows | Labs |
+|---|---|---|---|
+| AI4I 2020 Predictive Maintenance | [stephanmatzka/predictive-maintenance-dataset-ai4i-2020](https://www.kaggle.com/datasets/stephanmatzka/predictive-maintenance-dataset-ai4i-2020) | 10,000 | 4, 5, 6, 13, 19 |
+| Steel Industry Energy Consumption | [csafrit2/steel-industry-energy-consumption](https://www.kaggle.com/datasets/csafrit2/steel-industry-energy-consumption) | 35,040 | 5, 6, 7, 15, 19 |
+| Online Retail II | [mashlyn/online-retail-ii-uci](https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci) | 1,067,371 | 8 |
+| DataCo Smart Supply Chain | [shashwatwork/dataco-smart-supply-chain-for-big-data-analysis](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis) | 180,519 | 9, 10, 15, 16, 18 |
+| Steel Plates Faults | [uciml/faulty-steel-plates](https://www.kaggle.com/datasets/uciml/faulty-steel-plates) | 1,941 | 6 |
+| Concrete Compressive Strength | [maajdl/yeh-concret-data](https://www.kaggle.com/datasets/maajdl/yeh-concret-data) | 1,030 | 6, 13 |
+
+The pinned copies are identical to the Kaggle files (checked value by value against the UCI originals), or marked DERIVED in their data cards, so that the checkpoints and answer keys stay valid. Small teaching files for Solver, engineering economy, CPM, DOE and OEE are in `labs/lab-NN/datasets/`.
 
 ## The book
 
-[Download the lab book (PDF)](https://ramizassaf.github.io/calie-2026/downloads/CALIE_2026_Lab_Book.pdf): a designed cover, contents, all 19 labs with their assessments and references, and 389 questions and problems (review questions, data problems, challenge problems, self-checks and analytical exercises), plus a bibliography, a dataset index, software setup and a quick reference. Every data file name in the PDF links to the file. The book prints no answers; an instructor key is available from the author.
+[Download the lab book (PDF)](https://ramizassaf.github.io/calie-2026/downloads/CALIE_2026_Lab_Book.pdf): all 19 labs with their guided activities, AI activities, exit tickets, assessments and references, 391 questions and problems, the AI rules, a bibliography and a dataset index. The book prints no answers; an instructor key and an instructor guide with session plans are available from the author.
 
 ## Contents
 
 | Part | Labs |
 |---|---|
-| I. Professional and communication skills | 1 Resume and LinkedIn · 2 Technical presentations · 3 Generative AI and prompt engineering |
-| II. Documentation and Excel core | 4 Word, Google Docs and Notion · 5 Excel foundations · 6 Plotting and visualisation |
-| III. Excel for analytics, data and decisions | 7 PivotTables and dashboards · 8 Power Query · 9 SQLite part 1 · 10 SQLite part 2 · 11 Solver part 1 · 12 Solver part 2 · 13 Statistics and DOE · 14 Engineering economy |
-| IV. Advanced analytics and planning (extension) | 15 Demand forecasting · 16 Monte Carlo risk analysis · 17 CPM and PERT scheduling · 18 Power BI, DAX and Tableau · 19 Python for IE data analysis |
+| I. Professional and communication skills | 1 Resume and LinkedIn · 2 Technical presentations · 3 Word, Google Docs and Notion |
+| II. Excel for engineering data | 4 Excel I: tables, references and formulas · 5 Excel II: dynamic arrays, GROUPBY, LAMBDA and the Excel agent · 6 Charts for engineers · 7 PivotTables, dashboards and OEE |
+| III. Data, models and decisions | 8 Power Query · 9 SQL I · 10 SQL II · 11 Solver part 1 · 12 Solver part 2 · 13 Statistics and DOE · 14 Engineering economy |
+| IV. Advanced analytics and planning (extension) | 15 Forecasting · 16 Monte Carlo risk · 17 CPM and PERT · 18 Power BI and Tableau · 19 Python |
 
-Also included:
-
-- **Test banks**: a 40-question quiz on Labs 1 to 5 (20 true/false, 20 multiple choice, 6 tricky) and 8 analytical CLOZE questions with 48 blanks. Both run in the browser with answer keys, and both ship as Moodle GIFT files.
-- **Worked solutions** to all 19 assessments, as a web page and a PDF.
-- **61 datasets**, including `shopfloor.db`, a 500-run SQLite production database.
-- **Downloads**: the full manual as one PDF, a bundle of PDFs and datasets, a Moodle package, and Lab 4 slides on Notion.
+Also included: 95 exit-ticket questions as a Moodle GIFT file, a page of guided-activity checkpoints, a Moodle package and a bundle of the book with the course files and classroom-size data.
 
 ## Layout
 
 | Path | Contents |
 |---|---|
 | `index.html` | Home page |
-| `labs/` | Labs index and `lab-01/` to `lab-19/`, each with `index.html` and a `datasets/` folder (76 data files, including `shopfloor.db` and the Lab 19 notebook) |
-| `test-banks/` | Quiz and CLOZE pages, GIFT files, plain-text keys, the CLOZE question 8 dataset |
-| `solutions/` | Worked solutions |
-| `datasets/` | Index of every data file |
-| `downloads/` | PDFs, bundle, Moodle package, slides |
-| `extras/` | Lab 6 extra: Google Sheets for visualisation |
-| `about/` | Course, software, answer keys, edition notes, author |
-| `assets/` | Shared styles and icon |
-
-The site is static. Open `index.html` locally or serve the folder; GitHub Pages publishes it from `main`.
-
-## Use in Moodle
-
-1. Unzip `downloads/CALIE_2026_Moodle_19weeks.zip`. Each `WeekNN/index.html` is self-contained; add it as a File or Page resource with that week's `datasets` files.
-2. Import the test banks: Question bank → Import → GIFT format.
-
-The answer keys and solutions are public on this site.
+| `labs/` | `lab-01/` to `lab-19/`; labs that use course files have a `datasets/` folder |
+| `data/` | The six public datasets with data cards |
+| `ai/` | Working with AI in this course |
+| `test-banks/` | Exit tickets (page, GIFT file, key) |
+| `solutions/` | Guided-activity checkpoints |
+| `datasets/` | Index of all data |
+| `downloads/` | Book, bundle, Moodle package, slides |
+| `about/`, `references/` | Course notes and bibliography |
 
 ## Author and license
 
@@ -57,7 +54,8 @@ Prepared by Dr. Ramiz Assaf, Department of Industrial Engineering, An-Najah Nati
 
 Copyright © 2026 Ramiz Assaf.
 
-- **Text, figures and questions** (lab pages, the book, test banks, solutions): [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
-- **Code and data** (SQL scripts, `shopfloor.db`, datasets, website source): MIT License. See [LICENSE](LICENSE).
+- **Text, figures and questions** (lab pages, the book, test banks): [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+- **Code and course files**: MIT License. See [LICENSE](LICENSE).
+- **Public datasets in `data/`**: their own licences (CC BY 4.0 on UCI and Mendeley; CC0 or as stated on Kaggle), credited in each data card.
 
-Suggested citation: Assaf, R. (2026). *Computer Applications Lab for Industrial Engineers* (CALIE 2026 ed.). An-Najah National University. https://ramizassaf.github.io/calie-2026/
+Suggested citation: Assaf, R. (2026). *Computer Applications Lab for Industrial Engineers* (CALIE 2026 ed., version 2). An-Najah National University. https://ramizassaf.github.io/calie-2026/
